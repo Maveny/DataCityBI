@@ -115,8 +115,7 @@ DataCityBI/
 
 Projeto desenvolvido como parte da transição de carreira para Análise de Dados / Business Intelligence.
 
-- Mateus Nascimento(<img width="1634" height="709" alt="image" src="https://github.com/user-attachments/assets/4ee1b55d-d7f8-4230-bc25-ec3944bf615d" />
-)
+- Mateus Nascimento(www.linkedin.com/in/mateus-nascimento-dados)
   
 
 ---
