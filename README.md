@@ -115,8 +115,9 @@ DataCityBI/
 
 Projeto desenvolvido como parte da transição de carreira para Análise de Dados / Business Intelligence.
 
-- [LinkedIn](SEU_LINK_AQUI)
-- Certificações: Google Data Analytics, Microsoft PL-300 (em andamento)
+- Mateus Nascimento(<img width="1634" height="709" alt="image" src="https://github.com/user-attachments/assets/4ee1b55d-d7f8-4230-bc25-ec3944bf615d" />
+)
+  
 
 ---
 
